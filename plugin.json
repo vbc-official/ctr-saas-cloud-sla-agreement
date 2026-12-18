@@ -1,0 +1,17 @@
+{
+  "name": "ctr-saas-cloud-sla-agreement",
+  "displayName": "Soạn thảo Hợp đồng dịch vụ Cloud/SaaS kèm cam kết chất lượng SLA",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-saas-cloud-sla-agreement",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng dịch vụ Cloud/SaaS kèm cam kết chất lượng SLA - Hợp đồng cung cấp dịch vụ phần mềm trên nền tảng đám mây (SaaS/Cloud Subscription) kèm | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-saas-cloud-sla-agreement cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-saas-cloud-sla-agreement"
+  ]
+}
